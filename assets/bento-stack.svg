@@ -1,0 +1,47 @@
+<svg width="540" height="176" viewBox="0 0 540 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <linearGradient id="sk-bg" x1="0" y1="0" x2="540" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5EEF9"/>
+      <stop offset="100%" stop-color="#D7E4F6"/>
+    </linearGradient>
+    <radialGradient id="sk-g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 150) scale(260 160)">
+      <stop stop-color="#60A5FA" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sk-g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 20) scale(220 130)">
+      <stop stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sk-rim" x1="0" y1="0" x2="540" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#ABC2E6" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ABC2E6" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="sk-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#1E3A8A" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="176" rx="20" fill="url(#sk-bg)"/>
+  <rect width="540" height="176" rx="20" fill="url(#sk-g1)"/>
+  <rect width="540" height="176" rx="20" fill="url(#sk-g2)"/>
+  <rect width="540" height="176" rx="20" fill="url(#sk-dots)"/>
+
+  <text x="28" y="38" fill="#1D4ED8" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8">FOCUS &amp; STACK</text>
+
+  <circle cx="34" cy="70" r="4" fill="#2563EB"/>
+  <text x="48" y="74" fill="#475569" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">AI &amp; WORKFLOW</text>
+  <text x="172" y="74" fill="#0F172A" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="12" font-weight="500">AI-Driven Dev · Agent Skills · Dev Tooling</text>
+
+  <line x1="28" y1="92" x2="512" y2="92" stroke="#1E3A8A" stroke-opacity="0.12" stroke-width="1"/>
+
+  <circle cx="34" cy="114" r="4" fill="#7C3AED"/>
+  <text x="48" y="118" fill="#475569" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">LANGUAGES</text>
+  <text x="172" y="118" fill="#0F172A" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="12" font-weight="500">Kotlin · Java · C++ · Shell</text>
+
+  <line x1="28" y1="136" x2="512" y2="136" stroke="#1E3A8A" stroke-opacity="0.12" stroke-width="1"/>
+
+  <circle cx="34" cy="157" r="4" fill="#059669"/>
+  <text x="48" y="161" fill="#475569" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">SYSTEMS</text>
+  <text x="172" y="161" fill="#0F172A" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="12" font-weight="500">WebView · Binder/Ashmem · Gradle · SVG</text>
+  <rect x="0.75" y="0.75" width="538.5" height="174.5" rx="19.25" stroke="url(#sk-rim)" stroke-width="1.5"/>
+</svg>

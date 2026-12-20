@@ -1,0 +1,38 @@
+<svg width="540" height="188" viewBox="0 0 540 188" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <linearGradient id="ab-bg" x1="0" y1="0" x2="540" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E4EEFD"/>
+      <stop offset="100%" stop-color="#D3E3FB"/>
+    </linearGradient>
+    <radialGradient id="ab-g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(480 20) scale(290 180)">
+      <stop stop-color="#60A5FA" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ab-g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50 180) scale(220 130)">
+      <stop stop-color="#A78BFA" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ab-rim" x1="0" y1="0" x2="540" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#9FC0F2" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#9FC0F2" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="ab-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#1E3A8A" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="540" height="188" rx="20" fill="url(#ab-bg)"/>
+  <rect width="540" height="188" rx="20" fill="url(#ab-g1)"/>
+  <rect width="540" height="188" rx="20" fill="url(#ab-g2)"/>
+  <rect width="540" height="188" rx="20" fill="url(#ab-dots)"/>
+
+  <circle cx="34" cy="36" r="4" fill="#2563EB"/>
+  <text x="48" y="40" fill="#1D4ED8" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8">ABOUT</text>
+
+  <text x="28" y="76" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.3">Software builder exploring AI-driven development.</text>
+
+  <text x="28" y="108" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Creator of AgentWeb (9.4k ★). A decade of shipping open-source</text>
+  <text x="28" y="130" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">libraries across mobile systems, IPC, and networking — now focused</text>
+  <text x="28" y="152" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">on AI coding workflows, agent skills, and design-to-code tooling.</text>
+  <rect x="0.75" y="0.75" width="538.5" height="186.5" rx="19.25" stroke="url(#ab-rim)" stroke-width="1.5"/>
+</svg>

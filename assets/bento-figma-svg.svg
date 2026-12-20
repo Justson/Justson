@@ -1,0 +1,50 @@
+<svg width="444" height="206" viewBox="0 0 444 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <linearGradient id="fs-bg" x1="0" y1="0" x2="444" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E6FA"/>
+      <stop offset="100%" stop-color="#EBD3F4"/>
+    </linearGradient>
+    <radialGradient id="fs-g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(385 24) scale(240 170)">
+      <stop stop-color="#C084FC" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fs-g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(55 190) scale(190 120)">
+      <stop stop-color="#F472B6" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fs-rim" x1="0" y1="0" x2="444" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#DAB2EA" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#DAB2EA" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="fs-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#1E3A8A" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="444" height="206" rx="20" fill="url(#fs-bg)"/>
+  <rect width="444" height="206" rx="20" fill="url(#fs-g1)"/>
+  <rect width="444" height="206" rx="20" fill="url(#fs-g2)"/>
+  <rect width="444" height="206" rx="20" fill="url(#fs-dots)"/>
+
+  <!-- Icon well -->
+  <rect x="26" y="24" width="38" height="38" rx="11" fill="#FFFFFFBF" stroke="#DAB2EA" stroke-width="1"/>
+  <path d="M37 49 C37 39, 53 47, 53 37" stroke="#9333EA" stroke-width="1.8" stroke-linecap="round"/><circle cx="37" cy="49" r="2.3" fill="#A855F7"/><circle cx="53" cy="37" r="2.3" fill="#A855F7"/>
+
+  <!-- Badge & arrow -->
+  <rect x="76" y="31" width="112" height="24" rx="12" fill="#FFFFFFAA" stroke="#DAB2EA" stroke-width="1"/>
+  <text x="132.0" y="46.8" text-anchor="middle" fill="#86198F" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="700">Kotlin · SVG</text>
+  <text x="416" y="47" text-anchor="end" fill="#9333EA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500">↗</text>
+
+  <!-- Title & description -->
+  <text x="26" y="96" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">figma-svg-view</text>
+  <text x="26" y="122" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">Direct Figma-to-Android SVG pipeline with</text>
+  <text x="26" y="142" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">runtime rendering and build-time conversion.</text>
+
+  <rect x="26" y="158" width="65" height="24" rx="7" fill="#FFFFFFA8" stroke="#E9D5FF" stroke-width="1"/>
+  <text x="58.5" y="173.8" text-anchor="middle" fill="#7E22CE" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Kotlin</text>
+  <rect x="99" y="158" width="48" height="24" rx="7" fill="#FFFFFFA8" stroke="#E9D5FF" stroke-width="1"/>
+  <text x="123.0" y="173.8" text-anchor="middle" fill="#7E22CE" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">SVG</text>
+  <rect x="155" y="158" width="65" height="24" rx="7" fill="#FFFFFFA8" stroke="#E9D5FF" stroke-width="1"/>
+  <text x="187.5" y="173.8" text-anchor="middle" fill="#7E22CE" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Gradle</text>
+  <rect x="0.75" y="0.75" width="442.5" height="204.5" rx="19.25" stroke="url(#fs-rim)" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg width="444" height="206" viewBox="0 0 444 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <linearGradient id="dl-bg" x1="0" y1="0" x2="444" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFF2FA"/>
+      <stop offset="100%" stop-color="#C9E7F6"/>
+    </linearGradient>
+    <radialGradient id="dl-g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(385 24) scale(240 170)">
+      <stop stop-color="#0EA5E9" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dl-g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(55 190) scale(190 120)">
+      <stop stop-color="#3B82F6" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dl-rim" x1="0" y1="0" x2="444" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#95CFE9" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#95CFE9" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="dl-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#1E3A8A" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="444" height="206" rx="20" fill="url(#dl-bg)"/>
+  <rect width="444" height="206" rx="20" fill="url(#dl-g1)"/>
+  <rect width="444" height="206" rx="20" fill="url(#dl-g2)"/>
+  <rect width="444" height="206" rx="20" fill="url(#dl-dots)"/>
+
+  <!-- Icon well -->
+  <rect x="26" y="24" width="38" height="38" rx="11" fill="#FFFFFFBF" stroke="#95CFE9" stroke-width="1"/>
+  <path d="M45 35 V47 M40 43 L45 48 L50 43 M38 51 H52" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Badge & arrow -->
+  <rect x="76" y="31" width="72" height="24" rx="12" fill="#FFFFFFAA" stroke="#95CFE9" stroke-width="1"/>
+  <text x="112.0" y="46.8" text-anchor="middle" fill="#0369A1" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="700">★ 430</text>
+  <text x="416" y="47" text-anchor="end" fill="#0284C7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500">↗</text>
+
+  <!-- Title & description -->
+  <text x="26" y="96" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">Downloader</text>
+  <text x="26" y="122" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">Lightweight, resumable file downloader built</text>
+  <text x="26" y="142" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">to stay fast, simple, and production-dependable.</text>
+
+  <rect x="26" y="158" width="50" height="24" rx="7" fill="#FFFFFFA8" stroke="#93C5FD" stroke-width="1"/>
+  <text x="51.0" y="173.8" text-anchor="middle" fill="#0369A1" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Java</text>
+  <rect x="84" y="158" width="72" height="24" rx="7" fill="#FFFFFFA8" stroke="#93C5FD" stroke-width="1"/>
+  <text x="120.0" y="173.8" text-anchor="middle" fill="#0369A1" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Android</text>
+  <rect x="164" y="158" width="94" height="24" rx="7" fill="#FFFFFFA8" stroke="#93C5FD" stroke-width="1"/>
+  <text x="211.0" y="173.8" text-anchor="middle" fill="#0369A1" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Networking</text>
+  <rect x="0.75" y="0.75" width="442.5" height="204.5" rx="19.25" stroke="url(#dl-rim)" stroke-width="1.5"/>
+</svg>

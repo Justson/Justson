@@ -1,0 +1,50 @@
+<svg width="444" height="206" viewBox="0 0 444 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <linearGradient id="sq-bg" x1="0" y1="0" x2="444" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFF5EE"/>
+      <stop offset="100%" stop-color="#C8ECE1"/>
+    </linearGradient>
+    <radialGradient id="sq-g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(385 24) scale(240 170)">
+      <stop stop-color="#10B981" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sq-g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(55 190) scale(190 120)">
+      <stop stop-color="#06B6D4" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sq-rim" x1="0" y1="0" x2="444" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#92D7C2" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#92D7C2" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="sq-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#1E3A8A" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="444" height="206" rx="20" fill="url(#sq-bg)"/>
+  <rect width="444" height="206" rx="20" fill="url(#sq-g1)"/>
+  <rect width="444" height="206" rx="20" fill="url(#sq-g2)"/>
+  <rect width="444" height="206" rx="20" fill="url(#sq-dots)"/>
+
+  <!-- Icon well -->
+  <rect x="26" y="24" width="38" height="38" rx="11" fill="#FFFFFFBF" stroke="#92D7C2" stroke-width="1"/>
+  <rect x="36" y="36" width="18" height="14" rx="2.5" stroke="#059669" stroke-width="1.7"/><path d="M38 47 L43 42 L47 46 L50 43 L52 45" stroke="#059669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Badge & arrow -->
+  <rect x="76" y="31" width="142" height="24" rx="12" fill="#FFFFFFAA" stroke="#92D7C2" stroke-width="1"/>
+  <text x="147.0" y="46.8" text-anchor="middle" fill="#047857" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="700">Kotlin · Tooling</text>
+  <text x="416" y="47" text-anchor="end" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500">↗</text>
+
+  <!-- Title & description -->
+  <text x="26" y="96" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">android-image-squeeze</text>
+  <text x="26" y="122" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">Not another Convert-to-WebP: audits assets,</text>
+  <text x="26" y="142" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2">picks safe routes, refuses images that band.</text>
+
+  <rect x="26" y="158" width="65" height="24" rx="7" fill="#FFFFFFA8" stroke="#86EFAC" stroke-width="1"/>
+  <text x="58.5" y="173.8" text-anchor="middle" fill="#047857" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Kotlin</text>
+  <rect x="99" y="158" width="79" height="24" rx="7" fill="#FFFFFFA8" stroke="#86EFAC" stroke-width="1"/>
+  <text x="138.5" y="173.8" text-anchor="middle" fill="#047857" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">IntelliJ</text>
+  <rect x="186" y="158" width="58" height="24" rx="7" fill="#FFFFFFA8" stroke="#86EFAC" stroke-width="1"/>
+  <text x="215.0" y="173.8" text-anchor="middle" fill="#047857" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Image</text>
+  <rect x="0.75" y="0.75" width="442.5" height="204.5" rx="19.25" stroke="url(#sq-rim)" stroke-width="1.5"/>
+</svg>

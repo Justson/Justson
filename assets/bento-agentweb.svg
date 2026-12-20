@@ -1,0 +1,65 @@
+<svg width="900" height="192" viewBox="0 0 900 192" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+  <defs>
+    <linearGradient id="aw-bg" x1="0" y1="0" x2="900" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <radialGradient id="aw-g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 20) scale(420 210)">
+      <stop stop-color="#60A5FA" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aw-g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(820 160) scale(320 190)">
+      <stop stop-color="#818CF8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aw-rim" x1="0" y1="0" x2="900" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#7DD3FC" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="aw-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#FFFFFF" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="192" rx="20" fill="url(#aw-bg)"/>
+  <rect width="900" height="192" rx="20" fill="url(#aw-g1)"/>
+  <rect width="900" height="192" rx="20" fill="url(#aw-g2)"/>
+  <rect width="900" height="192" rx="20" fill="url(#aw-dots)"/>
+
+  <!-- Decorative abstract glass orbital arcs on far right -->
+  <g opacity="0.72" fill="none">
+    <circle cx="804" cy="102" r="58" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle cx="804" cy="102" r="38" stroke="#E0F2FE" stroke-opacity="0.38" stroke-width="1.2"/>
+    <path d="M752 128 C778 82, 828 78, 858 110" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="804" cy="102" r="12" fill="#FFFFFF" fill-opacity="0.22" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="804" cy="102" r="4" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Top eyebrow pill + Star/Fork metrics -->
+  <rect x="28" y="24" width="110" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1"/>
+  <circle cx="42" cy="36" r="3.5" fill="#BAE6FD"/>
+  <text x="53" y="39.8" fill="#FFFFFF" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">FLAGSHIP</text>
+
+  <rect x="148" y="24" width="90" height="24" rx="12" fill="#0F172A" fill-opacity="0.24" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="193" y="39.8" text-anchor="middle" fill="#FEF08A" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="700">★ 9.4k</text>
+
+  <rect x="246" y="24" width="102" height="24" rx="12" fill="#0F172A" fill-opacity="0.18" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="297" y="39.8" text-anchor="middle" fill="#E0F2FE" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="600">1.6k forks</text>
+
+  <!-- Arrow -->
+  <text x="866" y="42" text-anchor="end" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500">↗</text>
+
+  <!-- Title & description -->
+  <text x="28" y="90" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.8">AgentWeb</text>
+  <text x="28" y="120" fill="#E0F2FE" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.2">Drop-in Android WebView library — clean API, JS bridge, file handling, and security defaults.</text>
+
+  <rect x="28" y="144" width="50" height="24" rx="7" fill="#FFFFFF22" stroke="#FFFFFF44" stroke-width="1"/>
+  <text x="53.0" y="159.8" text-anchor="middle" fill="#F0F9FF" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Java</text>
+  <rect x="86" y="144" width="72" height="24" rx="7" fill="#FFFFFF22" stroke="#FFFFFF44" stroke-width="1"/>
+  <text x="122.0" y="159.8" text-anchor="middle" fill="#F0F9FF" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Android</text>
+  <rect x="166" y="144" width="72" height="24" rx="7" fill="#FFFFFF22" stroke="#FFFFFF44" stroke-width="1"/>
+  <text x="202.0" y="159.8" text-anchor="middle" fill="#F0F9FF" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">WebView</text>
+  <rect x="246" y="144" width="122" height="24" rx="7" fill="#FFFFFF22" stroke="#FFFFFF44" stroke-width="1"/>
+  <text x="307.0" y="159.8" text-anchor="middle" fill="#F0F9FF" font-family="ui-monospace, 'SF Mono', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="500">Hybrid Runtime</text>
+  <rect x="0.75" y="0.75" width="898.5" height="190.5" rx="19.25" stroke="url(#aw-rim)" stroke-width="1.5"/>
+</svg>
