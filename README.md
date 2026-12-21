@@ -32,7 +32,6 @@
   <samp>
     <a href="https://github.com/Justson?tab=repositories">projects</a> &nbsp;·&nbsp;
     <a href="https://github.com/Justson/AgentWeb">agentweb</a> &nbsp;·&nbsp;
-    <a href="https://x.com/Christopher8kk">x / @Christopher8kk</a> &nbsp;·&nbsp;
-    <a href="https://www.jianshu.com/u/a52f305fac1c">writing</a>
+    <a href="https://x.com/Christopher8kk">x / @Christopher8kk</a>
   </samp>
 </p>
