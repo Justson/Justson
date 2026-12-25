@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./assets/hero-aurora.webp" alt="Justson — AI-Native Builder, Open Source, Shenzhen" width="100%" />
-</p>
+
 
 <p align="center">
   <img src="./assets/bento-about.svg" alt="About Justson" width="60%" />
